@@ -1,0 +1,2990 @@
+{
+ "url": "http://127.0.0.1:8777/?v=42",
+ "at": "2026-11-28T11:27:47.487Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.93,
+    0.27,
+    0.26,
+    0.58,
+    0.66,
+    0.17,
+    0.68
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 6097,
+     "screens": 6.8,
+     "words": 976,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 10,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "max.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "MAXIM MELICHOV",
+     "words": 2,
+     "chars": 14,
+     "lines": 1,
+     "size": 96,
+     "vw": 6.7,
+     "font": "Big Shoulders Display",
+     "weight": 800,
+     "tracking": 0.005,
+     "leading": 0.86,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.68,
+     "top": 94,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "MAXIM MELICHOV",
+     "words": 2,
+     "lines": 1,
+     "size": 96,
+     "font": "Big Shoulders Display"
+    },
+    "headings": [
+     {
+      "text": "MAXIM MELICHOV",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 96,
+      "vw": 6.7,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.005,
+      "leading": 0.86,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.68,
+      "top": 94,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "WHAT I’VE BUILT",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 951,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "BLUETTS",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 96,
+      "vw": 6.7,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.005,
+      "leading": 0.86,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 1206,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "7",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.01,
+      "top": 1220,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "15",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.01,
+      "top": 1300,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "50×",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.03,
+      "top": 1451,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "218",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.02,
+      "top": 1506,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "BLUECODEC",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 1634,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "RENIKUDPLUS",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 1938,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "POLYG2P",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 2192,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "AUDIOFORGE",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 2558,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "MAMBOTTS",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.69,
+      "top": 2750,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "YIDDISH PHONIKUD TTS",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 2890,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "PAPERS",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 3230,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "ReNikud: Audio-Supervised Hebrew Grapheme-to-Phoneme Conversion",
+      "words": 5,
+      "chars": 63,
+      "lines": 2,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Archivo",
+      "weight": 650,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 3438,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Phonikud: Overcoming Phonetic Underspecification for Hebrew Text-To-Speech",
+      "words": 7,
+      "chars": 74,
+      "lines": 2,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Archivo",
+      "weight": 650,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 3760,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "WORK",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 4270,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "COMPETITIONS",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.33,
+      "top": 4270,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1st",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 4362,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "38/2,025",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 4515,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "103/1,874",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 4668,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "EDUCATION",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 5160,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "GET IN TOUCH",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 5622,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 23,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 7,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Big Shoulders Display",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      20,
+      28,
+      36,
+      60,
+      96
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.6
+     },
+     "measureChars": 55,
+     "max": {
+      "size": 96,
+      "vw": 6.7,
+      "font": "Big Shoulders Display",
+      "text": "Maxim Melichov"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.05,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Per-language table",
+      "above": "AUDIOFORGE",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2479
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 20,
+      "top": 512
+     },
+     {
+      "text": "02",
+      "size": 20,
+      "top": 512
+     },
+     {
+      "text": "03",
+      "size": 20,
+      "top": 512
+     },
+     {
+      "text": "04",
+      "size": 20,
+      "top": 512
+     },
+     {
+      "text": "05",
+      "size": 20,
+      "top": 512
+     },
+     {
+      "text": "06",
+      "size": 20,
+      "top": 512
+     }
+    ],
+    "color": {
+     "bodyBg": "#f1ece0",
+     "bodyBgHsl": {
+      "h": 42,
+      "s": 0.38,
+      "l": 0.91
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1d6a51",
+       "top": 0,
+       "hsl": {
+        "h": 161,
+        "s": 0.57,
+        "l": 0.26
+       }
+      },
+      {
+       "color": "#f1ece0",
+       "top": 839,
+       "hsl": {
+        "h": 42,
+        "s": 0.38,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#141210",
+       "top": 5510,
+       "hsl": {
+        "h": 30,
+        "s": 0.11,
+        "l": 0.07
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#141210",
+       "share": 0.49
+      },
+      {
+       "color": "#f4eedb",
+       "share": 0.19
+      },
+      {
+       "color": "#4a4237",
+       "share": 0.17
+      },
+      {
+       "color": "#cde3d7",
+       "share": 0.08
+      },
+      {
+       "color": "#f1ece0",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#f4eedb",
+      "hsl": {
+       "h": 46,
+       "s": 0.53,
+       "l": 0.91
+      },
+      "fg": "#141210"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 5,
+     "inHero": 2,
+     "radius": 3,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to projects",
+      "Play all six"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 17,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "img.portrait → rgb(244, 238, 219) 0px 0px 0px 3px",
+      "div.bridge__frame → rgba(0, 0, 0, 0.45) 0px 16px 32px -20px, rgba(255, 255, 255, 0.08) 0px 2px 0px 0",
+      "span.meter → rgb(11, 11, 11) 0px 0px 0px 1px, rgba(0, 0, 0, 0.45) 0px 3px 6px 0px inset",
+      "span.strip → rgb(0, 0, 0) 0px 0px 0px 1px"
+     ],
+     "gradients": 1,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.bridge__frame → url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='240'%3E%3Cfilter id='g'%"
+     ],
+     "gradientText": 0,
+     "hairlines": 26,
+     "hairlineSamples": [
+      "article#bluetts.feature 1168px",
+      "div 550px",
+      "div 550px",
+      "div 550px",
+      "div 550px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 2,
+     "mediaRadius": 10,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 0.28
+     },
+     {
+      "type": "bg-image",
+      "ratio": 0.16
+     }
+    ],
+    "nav": {
+     "links": 4,
+     "fixed": false,
+     "height": 352,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "big shoulders display",
+     "archivo"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 6097,
+    "margins": {
+     "left": 136,
+     "right": 136
+    },
+    "sections": [
+     {
+      "sel": "div.band.band--blue",
+      "tag": "div",
+      "top": 0,
+      "height": 839,
+      "words": 112,
+      "media": 9,
+      "middle": 0,
+      "heading": {
+       "text": "Maxim Melichov",
+       "size": 96,
+       "tag": "h1"
+      },
+      "left": 136,
+      "right": 136,
+      "textLeft": 136,
+      "textRight": 136,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.band.band--ivory",
+      "tag": "section",
+      "top": 839,
+      "height": 2279,
+      "words": 417,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "BlueTTS",
+       "size": 96,
+       "tag": "h3"
+      },
+      "left": 136,
+      "right": 136,
+      "textLeft": 136,
+      "textRight": 136,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#papers.band.band--blue",
+      "tag": "section",
+      "top": 3118,
+      "height": 1041,
+      "words": 147,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Papers",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 136,
+      "right": 141,
+      "textLeft": 136,
+      "textRight": 141,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.band.band--ivory",
+      "tag": "section",
+      "top": 4158,
+      "height": 1352,
+      "words": 171,
+      "media": 0,
+      "middle": 88,
+      "heading": {
+       "text": "Work",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 136,
+      "right": 137,
+      "textLeft": 136,
+      "textRight": 137,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.band.band--ink",
+      "tag": "footer",
+      "top": 5510,
+      "height": 587,
+      "words": 40,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Get in touch",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 136,
+      "right": 649,
+      "textLeft": 136,
+      "textRight": 649,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "MAXIM MELICHOV",
+      "size": 96,
+      "top": 94,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 136,
+      "n": 9
+     },
+     {
+      "x": 324,
+      "n": 3
+     },
+     {
+      "x": 823,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 13,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 0,
+     "y": 780,
+     "w": 1440,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.93,
+    0.36,
+    0.41,
+    0.41,
+    0.76,
+    0.28,
+    0.56
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 6949,
+     "screens": 6.8,
+     "words": 976,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 10,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "MAXIM MELICHOV",
+     "words": 2,
+     "chars": 14,
+     "lines": 1,
+     "size": 73,
+     "vw": 9.5,
+     "font": "Big Shoulders Display",
+     "weight": 800,
+     "tracking": 0.005,
+     "leading": 0.86,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.77,
+     "top": 72,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "MAXIM MELICHOV",
+     "words": 2,
+     "lines": 1,
+     "size": 73,
+     "font": "Big Shoulders Display"
+    },
+    "headings": [
+     {
+      "text": "MAXIM MELICHOV",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 73,
+      "vw": 9.5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.005,
+      "leading": 0.86,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 72,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "WHAT I’VE BUILT",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1038,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "BLUETTS",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 61.4,
+      "vw": 8,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.005,
+      "leading": 0.86,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1273,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "7",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.02,
+      "top": 1505,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "15",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 1559,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "50×",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 1710,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "218",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.04,
+      "top": 1765,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "BLUECODEC",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1893,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "RENIKUDPLUS",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2378,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "POLYG2P",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2787,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "AUDIOFORGE",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3308,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "MAMBOTTS",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3543,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "YIDDISH PHONIKUD TTS",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3725,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "PAPERS",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4021,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WORK",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4916,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "EDUCATION",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5706,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "COMPETITIONS",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6001,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1st",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 6072,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "38/2,025",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 6199,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "103/1,874",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 6326,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "GET IN TOUCH",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6573,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 21,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 7,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Big Shoulders Display",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      20,
+      28,
+      36,
+      38,
+      61,
+      73
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.6
+     },
+     "measureChars": 78,
+     "max": {
+      "size": 73,
+      "vw": 9.5,
+      "font": "Big Shoulders Display",
+      "text": "Maxim Melichov"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.05,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Per-language table",
+      "above": "AUDIOFORGE",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3229
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 20,
+      "top": 503
+     },
+     {
+      "text": "02",
+      "size": 20,
+      "top": 503
+     },
+     {
+      "text": "03",
+      "size": 20,
+      "top": 503
+     },
+     {
+      "text": "04",
+      "size": 20,
+      "top": 691
+     },
+     {
+      "text": "05",
+      "size": 20,
+      "top": 691
+     },
+     {
+      "text": "06",
+      "size": 20,
+      "top": 691
+     }
+    ],
+    "color": {
+     "bodyBg": "#f1ece0",
+     "bodyBgHsl": {
+      "h": 42,
+      "s": 0.38,
+      "l": 0.91
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1d6a51",
+       "top": 0,
+       "hsl": {
+        "h": 161,
+        "s": 0.57,
+        "l": 0.26
+       }
+      },
+      {
+       "color": "#26282a",
+       "top": 339,
+       "hsl": {
+        "h": 210,
+        "s": 0.05,
+        "l": 0.16
+       }
+      },
+      {
+       "color": "#f1ece0",
+       "top": 969,
+       "hsl": {
+        "h": 42,
+        "s": 0.38,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#141210",
+       "top": 6504,
+       "hsl": {
+        "h": 30,
+        "s": 0.11,
+        "l": 0.07
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#141210",
+       "share": 0.49
+      },
+      {
+       "color": "#f4eedb",
+       "share": 0.19
+      },
+      {
+       "color": "#4a4237",
+       "share": 0.17
+      },
+      {
+       "color": "#cde3d7",
+       "share": 0.08
+      },
+      {
+       "color": "#f1ece0",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#f4eedb",
+      "hsl": {
+       "h": 46,
+       "s": 0.53,
+       "l": 0.91
+      },
+      "fg": "#141210"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 5,
+     "inHero": 2,
+     "radius": 3,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to projects",
+      "Play all six"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 17,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "img.portrait → rgb(244, 238, 219) 0px 0px 0px 3px",
+      "div.bridge__frame → rgba(0, 0, 0, 0.45) 0px 16px 32px -20px, rgba(255, 255, 255, 0.08) 0px 2px 0px 0",
+      "span.meter → rgb(11, 11, 11) 0px 0px 0px 1px, rgba(0, 0, 0, 0.45) 0px 3px 6px 0px inset",
+      "span.strip → rgb(0, 0, 0) 0px 0px 0px 1px"
+     ],
+     "gradients": 7,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.bridge__frame → url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='240'%3E%3Cfilter id='g'%",
+      "span.meter → radial-gradient(120% 90% at 50% 105%, rgb(230, 218, 187) 0%, rgb(236, 227, 203) 55%, rgb(242, 234, 215) 100%)",
+      "span.meter → radial-gradient(120% 90% at 50% 105%, rgb(230, 218, 187) 0%, rgb(236, 227, 203) 55%, rgb(242, 234, 215) 100%)",
+      "span.meter → radial-gradient(120% 90% at 50% 105%, rgb(230, 218, 187) 0%, rgb(236, 227, 203) 55%, rgb(242, 234, 215) 100%)"
+     ],
+     "gradientText": 0,
+     "hairlines": 26,
+     "hairlineSamples": [
+      "article#bluetts.feature 707px",
+      "div 707px",
+      "div 707px",
+      "div 707px",
+      "div 707px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 2,
+     "mediaRadius": 10,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 0.45
+     },
+     {
+      "type": "bg-image",
+      "ratio": 0.34
+     }
+    ],
+    "nav": {
+     "links": 4,
+     "fixed": false,
+     "height": 326,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "big shoulders display",
+     "archivo"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 6949,
+    "margins": {
+     "left": 31,
+     "right": 44
+    },
+    "sections": [
+     {
+      "sel": "div.band.band--blue",
+      "tag": "div",
+      "top": 0,
+      "height": 969,
+      "words": 112,
+      "media": 8,
+      "middle": 0,
+      "heading": {
+       "text": "Maxim Melichov",
+       "size": 73,
+       "tag": "h1"
+      },
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.band.band--ivory",
+      "tag": "section",
+      "top": 969,
+      "height": 2983,
+      "words": 417,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "BlueTTS",
+       "size": 61,
+       "tag": "h3"
+      },
+      "left": 31,
+      "right": 40,
+      "textLeft": 31,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#papers.band.band--blue",
+      "tag": "section",
+      "top": 3952,
+      "height": 895,
+      "words": 147,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Papers",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 60,
+      "textLeft": 31,
+      "textRight": 60,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.band.band--ivory",
+      "tag": "section",
+      "top": 4847,
+      "height": 1657,
+      "words": 171,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Work",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 60,
+      "textLeft": 31,
+      "textRight": 60,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.band.band--ink",
+      "tag": "footer",
+      "top": 6504,
+      "height": 446,
+      "words": 40,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Get in touch",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 83,
+      "textLeft": 31,
+      "textRight": 83,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "MAXIM MELICHOV",
+      "size": 73,
+      "top": 72,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 31,
+      "n": 10
+     },
+     {
+      "x": 150,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 13,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    1,
+    0.6,
+    0.4,
+    0.33,
+    0.48,
+    0.87,
+    0.63,
+    0.34,
+    0.38,
+    0.78
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 8211,
+     "screens": 9.7,
+     "words": 976,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 10,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "MAXIM MELICHOV",
+     "words": 2,
+     "chars": 14,
+     "lines": 2,
+     "size": 52,
+     "vw": 13.3,
+     "font": "Big Shoulders Display",
+     "weight": 800,
+     "tracking": 0.005,
+     "leading": 0.86,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "right",
+     "widthRatio": 0.67,
+     "top": 24,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "MAXIM MELICHOV",
+     "words": 2,
+     "lines": 2,
+     "size": 52,
+     "font": "Big Shoulders Display"
+    },
+    "headings": [
+     {
+      "text": "MAXIM MELICHOV",
+      "words": 2,
+      "chars": 14,
+      "lines": 2,
+      "size": 52,
+      "vw": 13.3,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.005,
+      "leading": 0.86,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.67,
+      "top": 24,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "WHAT I’VE BUILT",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1014,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "BLUETTS",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 56,
+      "vw": 14.4,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.005,
+      "leading": 0.86,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1339,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "7",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 1595,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "15",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 1676,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "50×",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.1,
+      "top": 1853,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "218",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 1908,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "BLUECODEC",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2036,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "RENIKUDPLUS",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2569,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "POLYG2P",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3025,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "AUDIOFORGE",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3620,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "MAMBOTTS",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3907,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "YIDDISH PHONIKUD TTS",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4116,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "PAPERS",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4402,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WORK",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5574,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "EDUCATION",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6655,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "COMPETITIONS",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 7008,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1st",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 7077,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "38/2,025",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 7288,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "103/1,874",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 7441,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "GET IN TOUCH",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Big Shoulders Display",
+      "weight": 800,
+      "tracking": 0.01,
+      "leading": 0.95,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 7704,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 21,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 7,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Big Shoulders Display",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      20,
+      28,
+      36,
+      52,
+      56
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.6
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 56,
+      "vw": 14.4,
+      "font": "Big Shoulders Display",
+      "text": "BlueTTS"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.04,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Skip to projects",
+      "above": "MAXIM MELICHOV",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 17,
+      "top": -60
+     },
+     {
+      "text": "Per-language table",
+      "above": "AUDIOFORGE",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3541
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 20,
+      "top": 512
+     },
+     {
+      "text": "02",
+      "size": 20,
+      "top": 512
+     },
+     {
+      "text": "03",
+      "size": 20,
+      "top": 512
+     },
+     {
+      "text": "04",
+      "size": 20,
+      "top": 624
+     },
+     {
+      "text": "05",
+      "size": 20,
+      "top": 624
+     },
+     {
+      "text": "06",
+      "size": 20,
+      "top": 624
+     }
+    ],
+    "color": {
+     "bodyBg": "#f1ece0",
+     "bodyBgHsl": {
+      "h": 42,
+      "s": 0.38,
+      "l": 0.91
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1d6a51",
+       "top": 0,
+       "hsl": {
+        "h": 161,
+        "s": 0.57,
+        "l": 0.26
+       }
+      },
+      {
+       "color": "#f1ece0",
+       "top": 950,
+       "hsl": {
+        "h": 42,
+        "s": 0.38,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#141210",
+       "top": 7640,
+       "hsl": {
+        "h": 30,
+        "s": 0.11,
+        "l": 0.07
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#141210",
+       "share": 0.49
+      },
+      {
+       "color": "#f4eedb",
+       "share": 0.19
+      },
+      {
+       "color": "#4a4237",
+       "share": 0.17
+      },
+      {
+       "color": "#cde3d7",
+       "share": 0.08
+      },
+      {
+       "color": "#f1ece0",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#f4eedb",
+      "hsl": {
+       "h": 46,
+       "s": 0.53,
+       "l": 0.91
+      },
+      "fg": "#141210"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 5,
+     "inHero": 2,
+     "radius": 3,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to projects",
+      "Play all six"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 17,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "img.portrait → rgb(244, 238, 219) 0px 0px 0px 3px",
+      "div.bridge__frame → rgba(0, 0, 0, 0.45) 0px 16px 32px -20px, rgba(255, 255, 255, 0.08) 0px 2px 0px 0",
+      "span.meter → rgb(11, 11, 11) 0px 0px 0px 1px, rgba(0, 0, 0, 0.45) 0px 3px 6px 0px inset",
+      "span.strip → rgb(0, 0, 0) 0px 0px 0px 1px"
+     ],
+     "gradients": 7,
+     "scrims": 0,
+     "gradientSamples": [
+      "div.bridge__frame → url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='240'%3E%3Cfilter id='g'%",
+      "span.meter → radial-gradient(120% 90% at 50% 105%, rgb(230, 218, 187) 0%, rgb(236, 227, 203) 55%, rgb(242, 234, 215) 100%)",
+      "span.meter → radial-gradient(120% 90% at 50% 105%, rgb(230, 218, 187) 0%, rgb(236, 227, 203) 55%, rgb(242, 234, 215) 100%)",
+      "span.meter → radial-gradient(120% 90% at 50% 105%, rgb(230, 218, 187) 0%, rgb(236, 227, 203) 55%, rgb(242, 234, 215) 100%)"
+     ],
+     "gradientText": 0,
+     "hairlines": 26,
+     "hairlineSamples": [
+      "article#bluetts.feature 358px",
+      "div 358px",
+      "div 358px",
+      "div 358px",
+      "div 358px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 2,
+     "mediaRadius": 10,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 0.38
+     },
+     {
+      "type": "bg-image",
+      "ratio": 0.24
+     }
+    ],
+    "nav": {
+     "links": 4,
+     "fixed": false,
+     "height": 414,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "big shoulders display",
+     "archivo"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 8211,
+    "margins": {
+     "left": 16,
+     "right": 18
+    },
+    "sections": [
+     {
+      "sel": "div.band.band--blue",
+      "tag": "div",
+      "top": 0,
+      "height": 950,
+      "words": 112,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "Maxim Melichov",
+       "size": 52,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.band.band--ivory",
+      "tag": "section",
+      "top": 950,
+      "height": 3388,
+      "words": 417,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "BlueTTS",
+       "size": 56,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 18,
+      "textLeft": 16,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#papers.band.band--blue",
+      "tag": "section",
+      "top": 4338,
+      "height": 1172,
+      "words": 147,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Papers",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 18,
+      "textLeft": 16,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.band.band--ivory",
+      "tag": "section",
+      "top": 5510,
+      "height": 2130,
+      "words": 171,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Work",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 18,
+      "textLeft": 16,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.band.band--ink",
+      "tag": "footer",
+      "top": 7640,
+      "height": 572,
+      "words": 40,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Get in touch",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 25,
+      "textLeft": 16,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "MAXIM MELICHOV",
+      "size": 52,
+      "top": 24,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 12
+     },
+     {
+      "x": 112,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 13,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "1 eyebrow/kicker label(s) above headings: \"Per-language table\" above \"AUDIOFORGE\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"01\", \"02\", \"03\", \"04\", \"05\", \"06\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "1 gradient fill(s): div.bridge__frame → url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='240'%3E%3Cfilter id='g'%",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "17 box-shadow(s) on elements at rest: img.portrait → rgb(244, 238, 219) 0px 0px 0px 3px | div.bridge__frame → rgba(0, 0, 0, 0.45) 0px 16px 32px -20px, rgba(255, 255, 255, 0.08) 0px 2px 0px 0 | span.meter → rgb(11, 11, 11) 0px 0px 0px 1px, rgba(0, 0, 0, 0.45) 0px 3px 6px 0px inset",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "26 thin rule(s)/divider line(s): article#bluetts.feature 1168px | div 550px | div 550px | div 550px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #f1ece0, section #f1ece0, button #f4eedb).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (5.6:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 1 picture(s) on the page (1 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 0 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/maxm/maxmelichov.github.io/.taste-skill/after/desktop-fold.jpg",
+   "pages": [
+    "/Users/maxm/maxmelichov.github.io/.taste-skill/after/desktop-page-01.jpg",
+    "/Users/maxm/maxmelichov.github.io/.taste-skill/after/desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/maxm/maxmelichov.github.io/.taste-skill/after/tablet-fold.jpg",
+   "pages": [
+    "/Users/maxm/maxmelichov.github.io/.taste-skill/after/tablet-page-01.jpg",
+    "/Users/maxm/maxmelichov.github.io/.taste-skill/after/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/maxm/maxmelichov.github.io/.taste-skill/after/mobile-fold.jpg",
+   "pages": [
+    "/Users/maxm/maxmelichov.github.io/.taste-skill/after/mobile-page-01.jpg",
+    "/Users/maxm/maxmelichov.github.io/.taste-skill/after/mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

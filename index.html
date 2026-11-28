@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://maxmelichov.github.io/assets/max.webp">
 <meta property="og:url" content="https://maxmelichov.github.io/">
-<meta name="theme-color" content="#1e40af">
+<meta name="theme-color" content="#1d6a51">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -106,7 +106,6 @@
   <p class="lede">Hebrew is written without most of its vowels, so a TTS system first has to work out how each word is said. I work on every step: text to phonemes, phonemes to a compact audio representation, and back to a voice.</p>
 
   <article class="feature" id="bluetts" aria-labelledby="bluetts-title">
-    <span class="tab" aria-hidden="true">01</span>
     <div class="feature__main">
       <h3 id="bluetts-title" class="feature__name">BlueTTS</h3>
       <p class="feature__desc">Multilingual text-to-speech on ONNX Runtime. It clones a voice from a short clip and streams audio while it speaks, on an ordinary CPU or a GPU.</p>
@@ -124,7 +123,6 @@
 
   <ol class="projects" start="2">
     <li class="project">
-      <span class="tab" aria-hidden="true">02</span>
       <div class="project__body">
         <h3>BlueCodec</h3>
         <p>Speech autoencoder that compresses 44.1 kHz audio into a 24-channel continuous latent at about 86 frames per second. It is the latent space BlueTTS is trained in.</p>
@@ -146,7 +144,6 @@
       </figure>
     </li>
     <li class="project">
-      <span class="tab" aria-hidden="true">03</span>
       <div class="project__body">
         <h3>RenikudPlus</h3>
         <p>Turns unvocalized Hebrew text into IPA, with stress, for TTS and speech research. Trained without any benchmark-derived data.</p>
@@ -167,7 +164,6 @@
       </figure>
     </li>
     <li class="project">
-      <span class="tab" aria-hidden="true">04</span>
       <div class="project__body">
         <h3>polyg2p</h3>
         <p>Grapheme-to-phoneme in Rust for 21 languages. It writes espeak-ng’s IPA, so models trained on espeak phonemes can switch without retraining.</p>
@@ -194,7 +190,6 @@
       </figure>
     </li>
     <li class="project project--compact">
-      <span class="tab" aria-hidden="true">05</span>
       <div class="project__body">
         <h3>audioforge</h3>
         <p>A real-time speech front end for voice agents: one frozen NVIDIA streaming model with small heads for live words, voice activity, “is it the user?” and “is the turn over?”, over one WebSocket. Voice activity comes in 80 ms frames, with no separate VAD.</p>
@@ -202,7 +197,6 @@
       <p class="links-inline"><a href="https://github.com/maxmelichov/audioforge">Code</a></p>
     </li>
     <li class="project project--compact">
-      <span class="tab" aria-hidden="true">06</span>
       <div class="project__body">
         <h3>MamboTTS</h3>
         <p>BlueTTS as an offline desktop app for macOS, Linux and Windows, with a local HTTP API for scripts and tools.</p>
@@ -210,7 +204,6 @@
       <p class="links-inline"><a href="https://maxmelichov.github.io/MamboRambo-site/">Download</a><a href="https://github.com/maxmelichov/MamboTTS">Code</a></p>
     </li>
     <li class="project project--compact">
-      <span class="tab" aria-hidden="true">07</span>
       <div class="project__body">
         <h3>Yiddish Phonikud TTS</h3>
         <p>Hasidic Yiddish text in; vowel points, IPA and speech out. Built on Phonikud and BlueTTS.</p>
