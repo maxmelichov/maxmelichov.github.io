@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maxim Melichov · Voice AI Engineer</title>
+<meta name="description" content="Maxim Melichov builds speech models for Hebrew and other languages and releases them as open source: BlueTTS, BlueCodec, ReNikud, polyg2p.">
+<meta property="og:title" content="Maxim Melichov · Voice AI Engineer">
+<meta property="og:description" content="Open-source speech models for Hebrew and other languages. Press a channel to hear my voice, cloned by BlueTTS.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://maxmelichov.github.io/assets/max.webp">
+<meta property="og:url" content="https://maxmelichov.github.io/">
+<meta name="theme-color" content="#1e40af">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<div class="band band--blue band--hero">
+<header class="masthead wrap">
+  <img class="portrait" src="assets/max.webp" width="320" height="320" alt="Maxim Melichov">
+  <h1 class="name">Maxim Melichov</h1>
+  <nav class="links" aria-label="Profiles">
+    <a href="https://github.com/maxmelichov">GitHub</a>
+    <a href="https://huggingface.co/notmax123">Hugging Face</a>
+    <a href="https://www.linkedin.com/in/max-melichov">LinkedIn</a>
+    <a href="https://bluetts.com/">bluetts.com</a>
+  </nav>
+  <div class="intro">
+    <p class="fast">I build speech models for Hebrew and other languages, and release them as open source.</p>
+    <p class="role">Voice AI Engineer at Voicenter · M.Sc. student at Reichman University · Israel</p>
+    <p class="proof"><a href="#papers">Papers at IEEE SLT 2026 and Interspeech 2026</a> · <a href="#bluetts">BlueTTS, 218 stars on GitHub</a> · <a href="#competitions">BirdCLEF+ 2025, 38th of 2,025</a></p>
+  </div>
+</header>
+
+<section class="bridge wrap" aria-labelledby="bridge-title">
+  <h2 id="bridge-title" class="visually-hidden">Hear my voice in six languages</h2>
+  <div class="bridge__frame">
+    <svg class="screw screw--tl" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4.2"/><path d="M2.4 3.6 7.6 6.4"/></svg>
+    <svg class="screw screw--tr" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4.2"/><path d="M3.2 7.4 6.8 2.6"/></svg>
+    <svg class="screw screw--bl" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4.2"/><path d="M2.2 5.6 7.8 4.4"/></svg>
+    <svg class="screw screw--br" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4.2"/><path d="M4 2.3 6 7.7"/></svg>
+    <div class="bridge__row" id="meters">
+      <button class="channel" type="button" data-src="audio/max-he.mp3" data-lang="he" data-dir="rtl"
+        data-text="שלום, אני מקסים. אני בונה מודלים שהופכים טקסט בעברית לדיבור טבעי."
+        data-gloss="“Hello, I’m Maxim. I build models that turn Hebrew text into natural speech.”"
+        aria-pressed="false" aria-label="Play channel 1: my voice speaking Hebrew">
+        <span class="meter" aria-hidden="true"></span>
+        <span class="strip"><span class="strip__no">01</span><span class="strip__name">Hebrew</span><span class="strip__short" aria-hidden="true">HE</span><span class="lamp"></span></span>
+      </button>
+      <button class="channel" type="button" data-src="audio/max-en.mp3" data-lang="en" data-dir="ltr"
+        data-text="Hi, I’m Max. I build speech models, and this is my own voice, cloned by BlueTTS."
+        data-gloss=""
+        aria-pressed="false" aria-label="Play channel 2: my voice speaking English">
+        <span class="meter" aria-hidden="true"></span>
+        <span class="strip"><span class="strip__no">02</span><span class="strip__name">English</span><span class="strip__short" aria-hidden="true">EN</span><span class="lamp"></span></span>
+      </button>
+      <button class="channel" type="button" data-src="audio/max-ru.mp3" data-lang="ru" data-dir="ltr"
+        data-text="Привет, я Макс. Я создаю модели синтеза речи с открытым кодом."
+        data-gloss="“Hi, I’m Max. I build open-source speech synthesis models.”"
+        aria-pressed="false" aria-label="Play channel 3: my voice speaking Russian">
+        <span class="meter" aria-hidden="true"></span>
+        <span class="strip"><span class="strip__no">03</span><span class="strip__name">Russian</span><span class="strip__short" aria-hidden="true">RU</span><span class="lamp"></span></span>
+      </button>
+      <button class="channel" type="button" data-src="audio/max-es.mp3" data-lang="es" data-dir="ltr"
+        data-text="Hola, soy Max. Esta es mi propia voz, clonada con BlueTTS."
+        data-gloss="“Hi, I’m Max. This is my own voice, cloned with BlueTTS.”"
+        aria-pressed="false" aria-label="Play channel 4: my voice speaking Spanish">
+        <span class="meter" aria-hidden="true"></span>
+        <span class="strip"><span class="strip__no">04</span><span class="strip__name">Spanish</span><span class="strip__short" aria-hidden="true">ES</span><span class="lamp"></span></span>
+      </button>
+      <button class="channel" type="button" data-src="audio/max-de.mp3" data-lang="de" data-dir="ltr"
+        data-text="Hallo, ich bin Max. Das ist meine eigene Stimme, geklont mit BlueTTS."
+        data-gloss="“Hi, I’m Max. This is my own voice, cloned with BlueTTS.”"
+        aria-pressed="false" aria-label="Play channel 5: my voice speaking German">
+        <span class="meter" aria-hidden="true"></span>
+        <span class="strip"><span class="strip__no">05</span><span class="strip__name">German</span><span class="strip__short" aria-hidden="true">DE</span><span class="lamp"></span></span>
+      </button>
+      <button class="channel" type="button" data-src="audio/max-yi.mp3" data-lang="yi" data-dir="rtl"
+        data-text="גוט מאָרגן, איך הייס מאַקס."
+        data-gloss="“Good morning, my name is Max.”"
+        aria-pressed="false" aria-label="Play channel 6: my voice speaking Yiddish">
+        <span class="meter" aria-hidden="true"></span>
+        <span class="strip"><span class="strip__no">06</span><span class="strip__name">Yiddish</span><span class="strip__short" aria-hidden="true">YI</span><span class="lamp"></span></span>
+      </button>
+    </div>
+    <div class="scribble">
+      <div class="scribble__readout" aria-live="polite">
+        <p class="scribble__text is-idle" id="scribble-text">Press a channel to hear my voice</p>
+        <p class="scribble__gloss" id="scribble-gloss"></p>
+      </div>
+      <button class="scribble__all" type="button" id="play-all">Play all six</button>
+    </div>
+  </div>
+  <p class="bridge__note">Every channel is my own voice: <a href="https://github.com/maxmelichov/BlueTTS">BlueTTS</a>, my open-source text-to-speech model, cloned it from a 9-second recording and generated all six languages on a laptop CPU. The clips were only loudness-matched afterwards.</p>
+</section>
+</div>
+
+<main>
+<section id="work" class="band band--ivory" aria-labelledby="work-title">
+  <div class="wrap">
+  <h2 id="work-title">What I’ve built</h2>
+  <p class="lede">Hebrew is written without most of its vowels, so a TTS system first has to work out how each word is said. I work on every step: text to phonemes, phonemes to a compact audio representation, and back to a voice.</p>
+
+  <article class="feature" id="bluetts" aria-labelledby="bluetts-title">
+    <span class="tab" aria-hidden="true">01</span>
+    <div class="feature__main">
+      <h3 id="bluetts-title" class="feature__name">BlueTTS</h3>
+      <p class="feature__desc">Multilingual text-to-speech on ONNX Runtime. It clones a voice from a short clip and streams audio while it speaks, on an ordinary CPU or a GPU.</p>
+      <p class="links-inline"><a href="https://github.com/maxmelichov/BlueTTS">Code</a><a href="https://huggingface.co/spaces/notmax123/BlueV3">Live demo</a><a href="https://bluetts.com/">Site</a></p>
+    </div>
+    <dl class="facts">
+      <div><dt>Languages</dt><dd><b>7</b> Hebrew, English, Spanish, Italian, German, Russian, Yiddish</dd></div>
+      <div><dt>Voices</dt><dd><b>15</b> built in, plus cloning from a clip of about 9 seconds</dd></div>
+      <div><dt>Output</dt><dd>Streaming, chunk by chunk</dd></div>
+      <div><dt>Runtime</dt><dd>ONNX Runtime</dd></div>
+      <div><dt>Speed</dt><dd><b>50×</b> real time on an Apple M5</dd></div>
+      <div><dt>GitHub</dt><dd><b>218</b> stars</dd></div>
+    </dl>
+  </article>
+
+  <ol class="projects" start="2">
+    <li class="project">
+      <span class="tab" aria-hidden="true">02</span>
+      <div class="project__body">
+        <h3>BlueCodec</h3>
+        <p>Speech autoencoder that compresses 44.1 kHz audio into a 24-channel continuous latent at about 86 frames per second. It is the latent space BlueTTS is trained in.</p>
+        <p class="links-inline"><a href="https://github.com/maxmelichov/blue-codec">Code</a><a href="https://huggingface.co/notmax123/blue-codec">Weights</a></p>
+      </div>
+      <figure class="chart">
+        <table class="bars" style="--min: 0.9; --max: 1">
+          <caption class="visually-hidden">STOI by codec, higher is better</caption>
+          <thead class="visually-hidden"><tr><th scope="col">Codec</th><th scope="col">STOI</th></tr></thead>
+          <tbody>
+            <tr class="is-mine"><th scope="row">Blue codec</th><td><span class="bar" style="--v: 0.980"></span><span class="bars__val">0.980</span></td></tr>
+            <tr><th scope="row">DAC 44.1 kHz</th><td><span class="bar" style="--v: 0.975"></span><span class="bars__val">0.975</span></td></tr>
+            <tr><th scope="row">EnCodec 24 kHz</th><td><span class="bar" style="--v: 0.943"></span><span class="bars__val">0.943</span></td></tr>
+            <tr><th scope="row">SNAC 32 kHz</th><td><span class="bar" style="--v: 0.932"></span><span class="bars__val">0.932</span></td></tr>
+            <tr><th scope="row">Mimi</th><td><span class="bar" style="--v: 0.923"></span><span class="bars__val">0.923</span></td></tr>
+          </tbody>
+        </table>
+        <figcaption>STOI, higher is better; bars start at 0.90. DAC leads on PESQ (3.91 against 3.57). Blue codec is a continuous latent built for flow-matching TTS, not a low-bitrate codec. <a href="https://github.com/maxmelichov/blue-codec#readme">Full table of 12 systems</a></figcaption>
+      </figure>
+    </li>
+    <li class="project">
+      <span class="tab" aria-hidden="true">03</span>
+      <div class="project__body">
+        <h3>RenikudPlus</h3>
+        <p>Turns unvocalized Hebrew text into IPA, with stress, for TTS and speech research. Trained without any benchmark-derived data.</p>
+        <p class="links-inline"><a href="https://github.com/maxmelichov/RenikudPlus">Code</a><a href="https://pypi.org/project/renikud-plus/">PyPI</a></p>
+      </div>
+      <figure class="chart">
+        <table class="bars" style="--min: 0; --max: 100">
+          <caption class="visually-hidden">Overall word accuracy in percent, higher is better</caption>
+          <thead class="visually-hidden"><tr><th scope="col">System</th><th scope="col">Word accuracy, %</th></tr></thead>
+          <tbody>
+            <tr class="is-mine"><th scope="row">RenikudPlus</th><td><span class="bar" style="--v: 86.2"></span><span class="bars__val">86.2</span></td></tr>
+            <tr><th scope="row">Gemini</th><td><span class="bar" style="--v: 84.6"></span><span class="bars__val">84.6</span></td></tr>
+            <tr><th scope="row">ReNikud</th><td><span class="bar" style="--v: 78.2"></span><span class="bars__val">78.2</span></td></tr>
+            <tr><th scope="row">Phonikud</th><td><span class="bar" style="--v: 66.4"></span><span class="bars__val">66.4</span></td></tr>
+          </tbody>
+        </table>
+        <figcaption>Overall word accuracy on its benchmark, %, higher is better. On 126k words of unseen podcast speech it scores 93.3%. <a href="https://github.com/maxmelichov/RenikudPlus#benchmark">Benchmark</a></figcaption>
+      </figure>
+    </li>
+    <li class="project">
+      <span class="tab" aria-hidden="true">04</span>
+      <div class="project__body">
+        <h3>polyg2p</h3>
+        <p>Grapheme-to-phoneme in Rust for 21 languages. It writes espeak-ng’s IPA, so models trained on espeak phonemes can switch without retraining.</p>
+        <p class="links-inline"><a href="https://github.com/maxmelichov/polyg2p">Code</a></p>
+      </div>
+      <figure class="chart">
+        <table class="bars bars--paired" style="--min: 0; --max: 100">
+          <caption class="visually-hidden">Word accuracy in percent, polyg2p against espeak-ng, higher is better</caption>
+          <thead class="visually-hidden"><tr><th scope="col">Language</th><th scope="col">System</th><th scope="col">Word accuracy, %</th></tr></thead>
+          <tbody>
+            <tr class="is-mine"><th scope="row" rowspan="2">Italian</th><td class="bars__who">polyg2p</td><td><span class="bar" style="--v: 98.6"></span><span class="bars__val">98.6</span></td></tr>
+            <tr><td class="bars__who">espeak-ng</td><td><span class="bar" style="--v: 87.1"></span><span class="bars__val">87.1</span></td></tr>
+          </tbody>
+          <tbody>
+            <tr class="is-mine"><th scope="row" rowspan="2">Greek</th><td class="bars__who">polyg2p</td><td><span class="bar" style="--v: 99.3"></span><span class="bars__val">99.3</span></td></tr>
+            <tr><td class="bars__who">espeak-ng</td><td><span class="bar" style="--v: 81.0"></span><span class="bars__val">81.0</span></td></tr>
+          </tbody>
+          <tbody>
+            <tr class="is-mine"><th scope="row" rowspan="2">Russian</th><td class="bars__who">polyg2p</td><td><span class="bar" style="--v: 98.9"></span><span class="bars__val">98.9</span></td></tr>
+            <tr><td class="bars__who">espeak-ng</td><td><span class="bar" style="--v: 62.4"></span><span class="bars__val">62.4</span></td></tr>
+          </tbody>
+        </table>
+        <figcaption>Word accuracy on each language’s 20,000 most frequent Wiktionary words, %, higher is better (Italian reaches 99.7 with the optional lexicon pack). More accurate than espeak-ng in 17 languages and level in Turkish and Finnish; 35 to 65× faster in most. <a href="https://github.com/maxmelichov/polyg2p#languages">Per-language table</a></figcaption>
+      </figure>
+    </li>
+    <li class="project project--compact">
+      <span class="tab" aria-hidden="true">05</span>
+      <div class="project__body">
+        <h3>audioforge</h3>
+        <p>A real-time speech front end for voice agents: one frozen NVIDIA streaming model with small heads for live words, voice activity, “is it the user?” and “is the turn over?”, over one WebSocket. Voice activity comes in 80 ms frames, with no separate VAD.</p>
+      </div>
+      <p class="links-inline"><a href="https://github.com/maxmelichov/audioforge">Code</a></p>
+    </li>
+    <li class="project project--compact">
+      <span class="tab" aria-hidden="true">06</span>
+      <div class="project__body">
+        <h3>MamboTTS</h3>
+        <p>BlueTTS as an offline desktop app for macOS, Linux and Windows, with a local HTTP API for scripts and tools.</p>
+      </div>
+      <p class="links-inline"><a href="https://maxmelichov.github.io/MamboRambo-site/">Download</a><a href="https://github.com/maxmelichov/MamboTTS">Code</a></p>
+    </li>
+    <li class="project project--compact">
+      <span class="tab" aria-hidden="true">07</span>
+      <div class="project__body">
+        <h3>Yiddish Phonikud TTS</h3>
+        <p>Hasidic Yiddish text in; vowel points, IPA and speech out. Built on Phonikud and BlueTTS.</p>
+      </div>
+      <p class="links-inline"><a href="https://huggingface.co/spaces/notmax123/phonikud-yi-blue-tts">Try it</a></p>
+    </li>
+  </ol>
+  </div>
+</section>
+
+<section id="papers" class="band band--blue" aria-labelledby="papers-title">
+  <div class="wrap">
+  <h2 id="papers-title">Papers</h2>
+  <p class="lede">Two papers on Hebrew grapheme-to-phoneme conversion, accepted at IEEE SLT and Interspeech in 2026.</p>
+  <ul class="papers">
+    <li>
+      <h3><a href="https://arxiv.org/abs/2606.20179">ReNikud: Audio-Supervised Hebrew Grapheme-to-Phoneme Conversion</a></h3>
+      <p class="papers__venue">Accepted at IEEE SLT 2026</p>
+      <p class="papers__what">Learns how Hebrew is actually spoken from thousands of hours of unlabelled Hebrew audio, transcribed into phonemes by a speech recognizer, and predicts IPA at every letter. It beats earlier methods on existing Hebrew G2P benchmarks and on the new MILIM benchmark for spoken Hebrew.</p>
+      <p class="papers__meta"><b>Maxim Melichov</b>, Yakov Kolani, Morris Alper · arXiv 2606.20179</p>
+    </li>
+    <li>
+      <h3><a href="https://arxiv.org/abs/2506.12311">Phonikud: Overcoming Phonetic Underspecification for Hebrew Text-To-Speech</a></h3>
+      <p class="papers__venue">Accepted at Interspeech 2026</p>
+      <p class="papers__what">An open-source Hebrew G2P system that outputs fully specified IPA, stress included, released with the ILSpeech corpus and the first benchmark for Hebrew G2P. Small local TTS models fed its phonemes come close to large proprietary systems.</p>
+      <p class="papers__meta">Yakov Kolani, <b>Maxim Melichov</b>, Cobi Calev, Morris Alper · arXiv 2506.12311</p>
+    </li>
+  </ul>
+  </div>
+</section>
+
+<section class="band band--ivory" aria-label="Work, education and competitions">
+  <div class="wrap split">
+  <div>
+    <h2 id="log-title">Work</h2>
+    <ol class="log">
+      <li><span class="log__when">2026–</span><div><h3>Voicenter</h3><p class="log__role">Voice AI Engineer</p></div></li>
+      <li><span class="log__when">2026</span><div><h3>Voicy</h3><p class="log__role">Freelance</p><p>Voice-conversion agents with response times under 1.5 seconds.</p></div></li>
+      <li><span class="log__when">2023–25</span><div><h3>RainGuard AI</h3><p class="log__role">AI Engineer · Employee of the Year 2024</p><p>Built a voice-authenticity (deepfake) detector used in enterprise products. Optimized models with PyTorch, ONNX and TensorRT, and ported them to Android for on-device inference in C++ and Kotlin.</p></div></li>
+      <li><span class="log__when">2023–24</span><div><h3>Gaia</h3><p class="log__role">NLP Engineer</p><p>Named-entity recognition for email processing at about 95% accuracy; LLM fine-tuning.</p></div></li>
+      <li><span class="log__when">2022–23</span><div><h3>Holon Institute of Technology</h3><p class="log__role">Research Assistant</p><p>Machine learning for bioinformatics data, with a medical researcher.</p></div></li>
+    </ol>
+    <h2 class="sub">Education</h2>
+    <ol class="log">
+      <li><span class="log__when">2023–27</span><div><h3>Reichman University</h3><p class="log__role">M.Sc. Data Science &amp; Machine Learning</p></div></li>
+      <li><span class="log__when">2020–23</span><div><h3>Holon Institute of Technology</h3><p class="log__role">B.Sc. Computer Science</p></div></li>
+    </ol>
+  </div>
+  <div id="competitions">
+    <h2>Competitions</h2>
+    <ol class="peaks">
+      <li><span class="peaks__pos">1st</span><div><h3>RoboShaul deepfake competition</h3><p>Kan News, 2023. A deep-learning Hebrew TTS model built for the competition, mentored by Shaul Amsterdamski.</p></div></li>
+      <li><span class="peaks__pos">38<small>/2,025</small></span><div><h3>BirdCLEF+ 2025</h3><p>Kaggle. Identifying species in long soundscape recordings under a 90-minute CPU limit.</p></div></li>
+      <li><span class="peaks__pos">103<small>/1,874</small></span><div><h3>RSNA 2024</h3><p>Kaggle. Lumbar spine MRI: five conditions, five vertebral levels, three severity grades.</p></div></li>
+    </ol>
+  </div>
+  </div>
+</section>
+</main>
+
+<footer class="band band--ink">
+  <div class="wrap">
+  <section class="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Get in touch</h2>
+    <p>For roles, collaborations or voice-AI projects, message me on LinkedIn. For bugs and features, open an issue on the repo.</p>
+    <p class="contact__links">
+      <a class="button" href="https://www.linkedin.com/in/max-melichov">Message on LinkedIn</a>
+      <a class="button button--ghost" href="https://github.com/maxmelichov">GitHub</a>
+      <a class="button button--ghost" href="https://github.com/sponsors/maxmelichov">Sponsor</a>
+    </p>
+  </section>
+  <p class="foot">Audio: my voice, cloned and generated with BlueTTS BlueV3. © 2026 Maxim Melichov.</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

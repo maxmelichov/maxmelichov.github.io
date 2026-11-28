@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T10:26:56+00:00",
+  "title": "Design System: Maxim Melichov",
+  "extensions": {
+    "colorMeta": {
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Meter Ivory",
+        "canonical": "#f1e9d4",
+        "oklch": "oklch(93.5% 0.029 89.6)",
+        "tonalRamp": [
+          "#0e0b04",
+          "#29251a",
+          "#474234",
+          "#676150",
+          "#898270",
+          "#aba595",
+          "#cec9bb",
+          "#f3eee2"
+        ]
+      },
+      "ivory-deep": {
+        "role": "neutral",
+        "displayName": "Ivory Deep",
+        "canonical": "#e6dcc2",
+        "oklch": "oklch(89.6% 0.036 89.5)",
+        "tonalRamp": [
+          "#0f0b03",
+          "#2a2517",
+          "#484130",
+          "#69614b",
+          "#8a826b",
+          "#aca591",
+          "#cfc9b7",
+          "#f4eedf"
+        ]
+      },
+      "meter-face": {
+        "role": "neutral",
+        "displayName": "Meter Face",
+        "canonical": "#f6efdc",
+        "oklch": "oklch(95.3% 0.026 90.1)",
+        "tonalRamp": [
+          "#0e0b05",
+          "#28251b",
+          "#464235",
+          "#676152",
+          "#888272",
+          "#aaa596",
+          "#cec9bc",
+          "#f2eee4"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Meter Ink",
+        "canonical": "#141210",
+        "oklch": "oklch(18.4% 0.005 67.5)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262523",
+          "#434240",
+          "#63615e",
+          "#84827f",
+          "#a7a4a2",
+          "#cbc9c7",
+          "#f0eeec"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#4a4237",
+        "oklch": "oklch(38.4% 0.021 75.8)",
+        "tonalRamp": [
+          "#0e0a06",
+          "#29241d",
+          "#474138",
+          "#686055",
+          "#898176",
+          "#aba499",
+          "#cfc8bf",
+          "#f3eee6"
+        ]
+      },
+      "strip-black": {
+        "role": "tertiary",
+        "displayName": "Strip Black",
+        "canonical": "#121314",
+        "oklch": "oklch(18.6% 0.003 248.0)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#414243",
+          "#606162",
+          "#818284",
+          "#a4a5a6",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "steel": {
+        "role": "tertiary",
+        "displayName": "Steel",
+        "canonical": "#26282a",
+        "oklch": "oklch(27.6% 0.005 248.0)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404244",
+          "#5f6164",
+          "#808385",
+          "#a3a5a7",
+          "#c7c9cb",
+          "#edeff0"
+        ]
+      },
+      "steel-light": {
+        "role": "neutral",
+        "displayName": "Steel Light",
+        "canonical": "#393c3f",
+        "oklch": "oklch(35.4% 0.007 248.0)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232527",
+          "#404245",
+          "#5e6265",
+          "#7f8386",
+          "#a2a5a8",
+          "#c7c9cc",
+          "#eceff1"
+        ]
+      },
+      "walnut": {
+        "role": "tertiary",
+        "displayName": "Walnut",
+        "canonical": "#5b3a22",
+        "oklch": "oklch(38.2% 0.060 55.9)",
+        "tonalRamp": [
+          "#160701",
+          "#342010",
+          "#563b28",
+          "#7a5942",
+          "#9d7a62",
+          "#be9e88",
+          "#dfc3b0",
+          "#ffe9da"
+        ]
+      },
+      "walnut-dark": {
+        "role": "tertiary",
+        "displayName": "Walnut Dark",
+        "canonical": "#3c2615",
+        "oklch": "oklch(29.2% 0.043 57.7)",
+        "tonalRamp": [
+          "#130803",
+          "#302116",
+          "#513d2f",
+          "#735c4b",
+          "#967d6b",
+          "#b7a090",
+          "#d9c5b7",
+          "#fcebdf"
+        ]
+      },
+      "peak-red": {
+        "role": "secondary",
+        "displayName": "Peak Red",
+        "canonical": "#c8261b",
+        "oklch": "oklch(54.0% 0.198 29.3)",
+        "tonalRamp": [
+          "#2b0000",
+          "#560000",
+          "#830000",
+          "#b31c13",
+          "#db4839",
+          "#f97867",
+          "#ffa695",
+          "#ffd2c3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The masthead name only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads over a 3px ink rule."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project names in channel strips."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "The one real number per strip."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All reading text, 58-70ch."
+      },
+      "body-small": {
+        "displayName": "Body small",
+        "purpose": "Roles, metadata, captions in muted ink."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Links, buttons, strip numbers, log dates."
+      }
+    },
+    "shadows": [
+      {
+        "name": "frame-cast",
+        "value": "0 18px 40px -18px rgba(40, 24, 10, 0.55), 0 2px 0 rgba(255,255,255,0.08) inset",
+        "purpose": "Walnut bridge frame only."
+      },
+      {
+        "name": "meter-well",
+        "value": "0 0 0 1px #0b0b0b, 0 3px 6px rgba(0,0,0,0.45) inset",
+        "purpose": "Recessed meter face."
+      },
+      {
+        "name": "meter-well-hover",
+        "value": "0 0 0 1px #0b0b0b, 0 0 0 3px rgba(246,239,220,0.35), 0 3px 6px rgba(0,0,0,0.45) inset",
+        "purpose": "Meter face on channel hover."
+      },
+      {
+        "name": "strip-edge",
+        "value": "0 0 0 1px #000",
+        "purpose": "Hairline edge on strip labels, badges, scribble strip."
+      },
+      {
+        "name": "live-lamp",
+        "value": "0 0 8px 1px rgba(200,38,27,0.7)",
+        "purpose": "Lamp of the playing channel."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-control",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Button color transitions, 160ms."
+      },
+      {
+        "name": "needle-ballistics",
+        "value": "second-order spring, wn 13.5, zeta 0.8",
+        "purpose": "VU needle: about 300 ms rise, slight overshoot, driven by AnalyserNode RMS (-16 dBFS = 0 VU)."
+      },
+      {
+        "name": "power-on-sweep",
+        "value": "450ms delay, lean to -0.5 VU, release after 520ms",
+        "purpose": "One synchronized needle sweep on load; skipped under reduced motion."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transitions none; needles jump to target",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "strip-collapse",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink panel-switch button for the main contact action.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Message on LinkedIn</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-family:var(--display,'Big Shoulders Display','Arial Narrow',sans-serif);font-weight:700;font-size:1.25rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid #141210;border-radius:3px;transition:background-color 160ms cubic-bezier(0.16,1,0.3,1),color 160ms cubic-bezier(0.16,1,0.3,1);cursor:pointer;}.ds-btn:focus-visible{outline:3px solid #141210;outline-offset:3px;}.ds-btn-primary{background:#141210;color:#f1e9d4;}.ds-btn-primary:hover{background:#393c3f;border-color:#393c3f;}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Outlined secondary action; fills with ink on hover.",
+      "html": "<a class=\"ds-btn ds-btn-ghost\" href=\"#\">GitHub</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-family:var(--display,'Big Shoulders Display','Arial Narrow',sans-serif);font-weight:700;font-size:1.25rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid #141210;border-radius:3px;transition:background-color 160ms cubic-bezier(0.16,1,0.3,1),color 160ms cubic-bezier(0.16,1,0.3,1);cursor:pointer;}.ds-btn:focus-visible{outline:3px solid #141210;outline-offset:3px;}.ds-btn-ghost{background:transparent;color:#141210;}.ds-btn-ghost:hover{background:#141210;color:#f1e9d4;}"
+    },
+    {
+      "name": "Profile Links",
+      "kind": "nav",
+      "description": "Masthead link stack in display caps; ink bottom border on hover.",
+      "html": "<nav class=\"ds-links\"><a href=\"#\">GitHub</a><a href=\"#\">Hugging Face</a><a href=\"#\">LinkedIn</a></nav>",
+      "css": ".ds-links{display:flex;flex-direction:column;align-items:flex-end;gap:6px;background:#f1e9d4;padding:12px;}.ds-links a{font-family:'Big Shoulders Display','Arial Narrow',sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:#141210;border-bottom:2px solid transparent;line-height:1.1;}.ds-links a:hover{border-bottom-color:#141210;}.ds-links a:focus-visible{outline:3px solid #141210;outline-offset:3px;}"
+    },
+    {
+      "name": "Channel Strip Row",
+      "kind": "card",
+      "refersTo": "strip-number",
+      "description": "A project as a channel strip: number badge, name, function, one real figure, links.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-row-no\">01</span><div><h3 class=\"ds-row-name\">BlueTTS</h3><p class=\"ds-row-text\">Multilingual text-to-speech on ONNX Runtime.</p></div><p class=\"ds-row-fig\"><span>218</span> GitHub stars</p><p class=\"ds-row-links\"><a href=\"#\">Code</a><a href=\"#\">Live demo</a></p></div>",
+      "css": ".ds-row{display:grid;grid-template-columns:56px minmax(0,1.7fr) minmax(0,1fr) minmax(0,.8fr);gap:8px 28px;align-items:baseline;padding:22px 0;border-bottom:1px solid #141210;background:#f1e9d4;color:#141210;font:400 1.0625rem/1.55 'Archivo',sans-serif;font-variant-numeric:tabular-nums;}.ds-row-no{align-self:start;justify-self:start;font-family:'Big Shoulders Display','Arial Narrow',sans-serif;font-weight:700;font-size:1.25rem;line-height:1;color:#f6efdc;background:#121314;padding:5px 8px 4px;border-radius:2px;box-shadow:0 0 0 1px #000;margin-top:4px;}.ds-row-name{margin:0;font-family:'Big Shoulders Display','Arial Narrow',sans-serif;font-weight:800;font-size:2rem;line-height:1;text-transform:uppercase;letter-spacing:.01em;}.ds-row-text{margin:8px 0 0;}.ds-row-fig{margin:0;color:#4a4237;font-size:.9375rem;line-height:1.35;}.ds-row-fig span{display:block;font-family:'Big Shoulders Display','Arial Narrow',sans-serif;font-weight:700;font-size:2.25rem;line-height:1;color:#141210;margin-bottom:4px;}.ds-row-links{margin:0;display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:flex-end;font-weight:600;}.ds-row-links a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;}.ds-row-links a:hover{text-decoration-thickness:2px;}"
+    },
+    {
+      "name": "VU Meter Channel",
+      "kind": "custom",
+      "refersTo": "meter-face",
+      "description": "Signature: a meter button on the steel deck; strip label with lamp that turns peak red while playing.",
+      "html": "<div class=\"ds-deck\"><button class=\"ds-channel\" type=\"button\" aria-pressed=\"false\"><span class=\"ds-meter\"><svg viewBox=\"0 0 200 132\" aria-hidden=\"true\" style=\"display:block;width:100%;height:100%\"><path d=\"M30.6 59.6 A112 112 0 0 1 150.1 49.7\" fill=\"none\" stroke=\"#141210\" stroke-width=\"1.4\"/><path d=\"M150.1 49.7 A112 112 0 0 1 176.6 68.1\" fill=\"none\" stroke=\"#c8261b\" stroke-width=\"5\"/><text x=\"100\" y=\"92\" text-anchor=\"middle\" fill=\"#141210\" font-family=\"Big Shoulders Display, Arial Narrow, sans-serif\" font-weight=\"800\" font-size=\"15\" letter-spacing=\"2\">VU</text><line x1=\"100\" y1=\"150\" x2=\"40\" y2=\"44\" stroke=\"#141210\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"0\" y=\"118\" width=\"200\" height=\"14\" fill=\"#141210\"/></svg></span><span class=\"ds-strip\"><span class=\"ds-strip-no\">01</span><span class=\"ds-strip-name\">Hebrew · Noa</span><span class=\"ds-lamp\"></span></span></button><button class=\"ds-channel\" type=\"button\" aria-pressed=\"true\"><span class=\"ds-meter\"><svg viewBox=\"0 0 200 132\" aria-hidden=\"true\" style=\"display:block;width:100%;height:100%\"><path d=\"M30.6 59.6 A112 112 0 0 1 150.1 49.7\" fill=\"none\" stroke=\"#141210\" stroke-width=\"1.4\"/><path d=\"M150.1 49.7 A112 112 0 0 1 176.6 68.1\" fill=\"none\" stroke=\"#c8261b\" stroke-width=\"5\"/><text x=\"100\" y=\"92\" text-anchor=\"middle\" fill=\"#141210\" font-family=\"Big Shoulders Display, Arial Narrow, sans-serif\" font-weight=\"800\" font-size=\"15\" letter-spacing=\"2\">VU</text><line x1=\"100\" y1=\"150\" x2=\"40\" y2=\"44\" stroke=\"#141210\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"0\" y=\"118\" width=\"200\" height=\"14\" fill=\"#141210\"/></svg></span><span class=\"ds-strip\"><span class=\"ds-strip-no\">02</span><span class=\"ds-strip-name\">English · Daniel</span><span class=\"ds-lamp\"></span></span></button></div>",
+      "css": ".ds-deck{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:#26282a;padding:14px;border-radius:6px;max-width:520px;}.ds-channel{appearance:none;border:0;padding:0;margin:0;background:none;color:inherit;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:6px;text-align:left;border-radius:4px;}.ds-channel:focus-visible{outline:3px solid #f6efdc;outline-offset:4px;}.ds-meter{position:relative;display:block;aspect-ratio:5/3.3;background:radial-gradient(120% 90% at 50% 105%,#efe4c6 0%,#f6efdc 55%,#fbf6ea 100%);border-radius:3px;box-shadow:0 0 0 1px #0b0b0b,0 3px 6px rgba(0,0,0,.45) inset;overflow:hidden;}.ds-meter::after{content:'';position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,255,255,.45) 0%,rgba(255,255,255,0) 38%,rgba(255,255,255,0) 70%,rgba(255,255,255,.12) 100%);pointer-events:none;}.ds-channel:hover .ds-meter{box-shadow:0 0 0 1px #0b0b0b,0 0 0 3px rgba(246,239,220,.35),0 3px 6px rgba(0,0,0,.45) inset;}.ds-strip{display:flex;align-items:center;gap:10px;background:#121314;color:#f6efdc;padding:6px 10px;border-radius:2px;box-shadow:0 0 0 1px #000;}.ds-strip-no{font-family:'Big Shoulders Display','Arial Narrow',sans-serif;font-weight:700;font-size:1.25rem;line-height:1;}.ds-strip-name{font-family:'Big Shoulders Display','Arial Narrow',sans-serif;font-weight:600;font-size:1.0625rem;letter-spacing:.06em;text-transform:uppercase;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}.ds-lamp{margin-left:auto;width:9px;height:9px;border-radius:50%;background:#3a1512;box-shadow:0 0 0 1px #000 inset;flex:none;}.ds-channel[aria-pressed='true'] .ds-lamp{background:#c8261b;box-shadow:0 0 8px 1px rgba(200,38,27,.7);}.ds-channel[aria-pressed='true'] .ds-strip-name{color:#fff;}"
+    },
+    {
+      "name": "Scribble Strip",
+      "kind": "custom",
+      "refersTo": "scribble-strip",
+      "description": "Strip-black panel under the meters showing the playing sentence and its gloss.",
+      "html": "<div class=\"ds-scribble\" aria-live=\"polite\"><p class=\"ds-scribble-text\">Hi, I’m Max. I build speech models.</p><p class=\"ds-scribble-gloss\">Generated by BlueTTS.</p></div>",
+      "css": ".ds-scribble{background:#121314;color:#f6efdc;border-radius:2px;padding:14px 18px;min-height:84px;display:grid;align-content:center;gap:4px;box-shadow:0 0 0 1px #000;}.ds-scribble p{margin:0;}.ds-scribble-text{font-family:'Archivo',sans-serif;font-size:1.25rem;line-height:1.45;font-weight:500;}.ds-scribble-gloss{color:#b9af97;font-size:.9375rem;}"
+    },
+    {
+      "name": "Section Head",
+      "kind": "custom",
+      "description": "Condensed-caps headline over a 3px ink rule.",
+      "html": "<h2 class=\"ds-head\">What I’ve built</h2>",
+      "css": ".ds-head{margin:0;font-family:'Big Shoulders Display','Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(2.25rem,5vw,3.75rem);line-height:.95;letter-spacing:.01em;padding-bottom:14px;border-bottom:3px solid #141210;color:#141210;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The VU Meter Bridge",
+    "overview": "The site is a piece of studio hardware set on ivory paper. At the top sits a walnut-framed bridge of analog VU meters on a steel-charcoal deck; each meter is a channel that plays a real BlueTTS voice, and its needle follows the actual signal with VU ballistics. Everything below the bridge borrows the console's logic: lists are channel strips with a black numbered label, a name in tall condensed caps, one line of function, one real figure, and links.\n\nThe world is light and printed, not a dark dev-portfolio. Ivory ground and ink-black type carry the page; walnut, steel and strip-black belong to the hardware and appear only where the hardware does (the bridge, the strip labels, the scribble strip). Red is a signal, not decoration: it marks the scale past 0 VU and the lamp of the channel playing now.\n\nDensity is that of a spec sheet: hairline ink rules between rows, heavy rules under section heads, tabular numerals everywhere, and generous vertical air between blocks.",
+    "keyCharacteristics": [
+      "Ivory paper ground with ink-black type and rules.",
+      "Hardware materials (walnut, steel, strip-black) confined to the instrument and its labels.",
+      "Peak red reserved for over-0 VU and the live channel.",
+      "Tall condensed caps for names, headings, numbers and labels; a sturdy grotesk for reading.",
+      "Lists set as numbered channel strips, each carrying one real number.",
+      "Needles move with the audio (second-order ballistics, about 300 ms rise, slight overshoot); one power-on sweep at load, skipped under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Peak Rule",
+        "body": "Red appears only on the meter scale past 0 VU and on the channel playing now. Nothing else on the page is red: no links, no headings, no hover states.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hardware Boundary Rule",
+        "body": "Walnut and steel belong to the instrument. Strip-black may leave the bridge only as a channel-strip label (numbered badge, strip, scribble strip); it never becomes a section background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Legend Rule",
+        "body": "Condensed caps are for names, numbers, dates and labels, never for sentences. Any sentence is Archivo in sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Numerals are always tabular; figures in strips are real benchmark values with a short plain caption.",
+        "section": "typography"
+      },
+      {
+        "name": "The Object Depth Rule",
+        "body": "Shadows describe the hardware, not the layout. Paper-side content (strips, papers, log, buttons) never takes a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the page on Meter Ivory with ink type and ink rules; let the bridge be the only object with material and depth.",
+      "Do reserve Peak Red for the scale past 0 VU and the live channel's lamp.",
+      "Do set lists as numbered channel strips: number, name, one-line function, one real number, links.",
+      "Do use condensed caps for names, numbers, dates and labels, and Archivo for every sentence.",
+      "Do keep numerals tabular and figures real; leave the figure slot empty rather than invent one.",
+      "Do keep the needle tied to the real audio signal with VU ballistics, and honor reduced motion.",
+      "Do collapse grids by re-counting the module (4 to 2 meters, 4 tracks to 2) while keeping order."
+    ],
+    "donts": [
+      "Don't use red for links, hovers, headings or emphasis; it stops meaning \"signal\".",
+      "Don't spread walnut or steel beyond the instrument, or use strip-black as a section background.",
+      "Don't put shadows on paper-side content such as rows, papers, or buttons.",
+      "Don't set sentences in condensed caps or add a small label above a heading.",
+      "Don't make the meters decorative animation; a needle that moves without audio (other than the single power-on sweep) breaks the instrument."
+    ]
+  }
+}

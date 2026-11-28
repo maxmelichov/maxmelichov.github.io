@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T10:23:53.614Z",
+        "reason": "finish reviewer accepted: VU meter bridge world (walnut frame > steel panel > meters is one object; meter-ivory ground per direction contract; offset drop shadow + live-channel lamp)"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T10:23:53.631Z",
+        "reason": "finish reviewer accepted: VU meter bridge world (walnut frame > steel panel > meters is one object; meter-ivory ground per direction contract; offset drop shadow + live-channel lamp)"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T10:23:53.648Z",
+        "reason": "finish reviewer accepted: VU meter bridge world (walnut frame > steel panel > meters is one object; meter-ivory ground per direction contract; offset drop shadow + live-channel lamp)"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T10:23:53.663Z",
+        "reason": "finish reviewer: false positive, real h2 is 36-60px display"
+      }
+    ]
+  }
+}
